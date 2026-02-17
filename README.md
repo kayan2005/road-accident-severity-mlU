@@ -1,1 +1,11 @@
-# road-accident-severity-mlU
+flowchart TD
+A[Dataset: Kaggle\n"Injured and Dead in Accidents"\n1152 rows, 20 columns] --> B[Data Understanding & EDA\n• Check distributions\n• Missing values\n• Class balance]
+B --> C[Preprocessing\n• Clean missing values\n• Remove duplicates\n• Encode categorical features\n• Optional scaling]
+C --> D[Feature Engineering\n• Date → Month/DayOfWeek\n• Optional feature selection]
+D --> E[Define Target (Severity)\nMulti-class: Minor / Serious / Fatal\n(derived from injuries & fatalities)]
+E --> F[Split Data\nTrain/Test + Cross Validation]
+F --> G[Train Models (Multi-class)\n• Logistic Regression\n• Random Forest\n• XGBoost (optional)]
+G --> H[Evaluate\n• Accuracy\n• Macro F1\n• Confusion Matrix]
+H --> I[Hyperparameter Tuning\nGrid/Random Search]
+I --> J[Select Best Model]
+J --> K[Results & Insights\n• Key factors affecting severity\n• Recommendations for emergency response]
